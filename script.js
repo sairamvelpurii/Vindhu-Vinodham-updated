@@ -1,27 +1,34 @@
-window.onload = function () {
-  function resetLights() {
-    document.getElementById("div1").style.backgroundColor = "#333";
-    document.getElementById("div2").style.backgroundColor = "#333";
-    document.getElementById("div3").style.backgroundColor = "#333";
+let apiKey = "6b86bdbefbcc22547e6d9a91051718da";
+
+let search = document.getElementById("input");
+let btn = document.getElementById("submit");
+
+btn.addEventListener("click", function () {
+  let city = search.value.trim(); 
+  if (city === "") {
+    alert("Please enter a city name");
+    return;
   }
 
-  function trafficCycle() {
-    setTimeout(() => {
-      resetLights();
-      document.getElementById("div1").style.backgroundColor = "red";
-    }, 0);
+  let url = `https://api.openweathermap.org/data/2.5/weather?q=${city}&appid=${apiKey}&units=metric`;
 
-    setTimeout(() => {
-      resetLights();
-      document.getElementById("div2").style.backgroundColor = "yellow";
-    }, 2000);
+  fetch(url)
+    .then(response => {
+      if (!response.ok) {
+        throw new Error("City not found");
+      }
+      return response.json();
+    })
+    .then(data => {
+      let temperature = data.main.temp;
+      let condition = data.weather[0].main;
+      let cityName = data.name;
 
-    setTimeout(() => {
-      resetLights();
-      document.getElementById("div3").style.backgroundColor = "green";
-    }, 4000);
-  }
-
-  trafficCycle();
-  setInterval(trafficCycle, 6000);
-};
+      document.querySelector(".city").textContent = `City: ${cityName}`;
+      document.querySelector(".tempData").textContent = `Temperature: ${temperature}°C`;
+      document.querySelector(".condition").textContent = `Condition: ${condition}`;
+    })
+    .catch(error => {
+      alert(error.message);
+    });
+});

@@ -3,14 +3,21 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Beautiful Traffic Lights</title>
+  <title>Weather App</title>
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="traffic-container">
-    <div id="div1" class="light"></div>
-    <div id="div2" class="light"></div>
-    <div id="div3" class="light"></div>
+  <div class="container">
+    <h1>Weather App</h1>
+    <div class="inputDiv">
+      <input type="text" id="input" placeholder="Enter your city" />
+      <button id="submit">Get Weather</button>
+    </div>
+    <div class="result">
+      <p class="city">City: --</p>
+      <p class="tempData">Temperature: --°C</p>
+      <p class="condition">Condition: --</p>
+    </div>
   </div>
   <script src="script.js"></script>
 </body>
