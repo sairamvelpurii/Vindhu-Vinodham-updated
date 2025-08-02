@@ -1,24 +1,211 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Weather App</title>
-  <link rel="stylesheet" href="styles.css" />
+    <title>Food website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+
 </head>
 <body>
-  <div class="container">
-    <h1>Weather App</h1>
-    <div class="inputDiv">
-      <input type="text" id="input" placeholder="Enter your city" />
-      <button id="submit">Get Weather</button>
+  <header>
+    <div class="container">
+      <div class="name">
+        <p >Vindhu Vinodham</p>
+      </div>
+      <div class="list-div">
+        <nav class="nav-bar">
+          <ul class="list">
+            <li data-aos="slide-up"><a href="#home">Beliefs</a></li>
+            <li data-aos="slide-down"><a href="#locations">Locations</a></li>
+            <li data-aos="slide-up"><a href="#ourstory">Our Story</a></li>
+            <li data-aos="slide-down"><a href="#contact-us">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
     </div>
-    <div class="result">
-      <p class="city">City: --</p>
-      <p class="tempData">Temperature: --°C</p>
-      <p class="condition">Condition: --</p>
+  </header>    
+
+  <section  id="home">
+    <div class="body">
+      <div class="summary">
+        <p data-aos="fade-up" class="summary-main">
+          Welcome to Vindhu Vinodham<br>
+          A Grand Celebration of Telugu Flavours!
+        </p>
+        <p class="summary-body"> 
+          Our journey began with one simple belief:
+          <br>
+          ✨ "Every plate should tell a story — of home, of harvest, of harmony."
+          <br>
+          From hand-ground spices to slow-cooked curries, from fluffy rice served on banana leaves to rustic village-style sweets — every dish at Vindhu Vinodham is a tribute to the grandmothers, farmers, and festival kitchens of Telugu land.
+          <br>
+          Come hungry, leave with a full heart.
+        </p>
+
+        <div class="hungry-btn">
+        <button data-aos="flip-left" id="hungry-btn">
+          Hungry Already ??
+        </button>
+      </div>
+      </div>
+      <div class="image">
+        <img class="img-1" src="Vindhu vinodham.jpeg" alt="Image">
+      </div>
+      
+    </div>
+    
+  </section>
+
+  <main>
+    <section id="locations" class="section-2">
+      <div class="container-2">
+        <div data-aos="fade-up" class="bengaluru">
+          <h2>Bengaluru</h2>
+          <img src="bengaluru-img.webp" alt="Image here">
+        </div>
+        <div data-aos="fade-up" class="hyderabad">
+          <h2>Hyderabad</h2>
+          <img src="hyderabad-img.webp" alt="Image here">
+        </div>
+        <div data-aos="fade-up" class="vijayawada">
+          <h2>Vijayawada</h2>
+          <img src="vijayawada-img.webp" alt="Image here">
+        </div>
+        <div data-aos="fade-down" class="location-summary">
+    <h3>Vindhu Vinodham is Spreading Across States!</h3>
+    <p class="location-body">"From the busy
+       streets of Hyderabad to the food-loving 
+       lanes of Bengaluru, Vindhu Vinodham is serving
+        real Telugu flavors everywhere. 
+        We’re growing one tasty city at a time — come 
+        be a part of the journey!"
+    </p>
+  </div>
+      </div>
+    </section>
+    <section class="section-3">
+      <div class="container-3">
+        <div class="vv-img-div-1">
+        <img data-aos="zoom-in" class="vv-img" src="basic-vv.png" alt="Image here">
+      </div>
+      <div class="values">
+        <div>
+          <h3 class="sec-3-h3">
+            What Makes Vindhu Vinodham Truly Unique?
+          </h4>
+        </div>
+        <div class="div-2-sec-3">
+          <p class="sec-3-p1">
+            🌶️ Rooted in Tradition – పాత కాలపు రుచులు
+          </p>
+          <p data-aos="fade-up" class="sec-3-p2">
+            "Mana ammamma vaallaki telisina vantalu, ippudu mee plate lo.
+             Old Telugu recipes, reimagined for today."
+          </p>
+        </div>
+        <div class="div-2-sec-3">
+          <p class="sec-3-p1">
+            🌾 Locally Sourced – మన ఊరిలోని పదార్థాలు
+          </p>
+          <p data-aos="fade-up" class="sec-3-p2">
+            "From Guntur mirapakayalu to Nellore pappu — 
+            we bring Telugu land’s freshness to your table."
+          </p>
+        </div>
+        <div class="div-2-sec-3">
+          <p class="sec-3-p1">
+            🎶 Cultural Vibes – తెలుగుతనం ఉప్పొంగే వాతావరణం
+          </p>
+          <p data-aos="fade-up" class="sec-3-p2">
+            "From folk music to murals, Vindhu Vinodham isn’t just about food
+             — it’s about mana Telugu samskruthi."
+          </p>
+      </div>
+    </section>
+  <section id="ourstory">
+ <div class="blur-wrapper">
+      <div class="container-4">
+    <div class="heading-4">
+      <h1 data-aos="fade-down" class="con-4-h1">Where It All Begins</h1>
+    </div>
+
+    <div class="total-story">
+      <h4 class="sec-4-h2">🏡 Our Story – How Vindhu Vinodham Began</h4>
+
+      <p data-aos="fade-up">
+        It all began in a small Telugu home, where Sundays were filled with the smell 
+        of <strong>pulihora</strong>, <strong>crispy garelu</strong>, and the sound of happy chatter in the backyard.
+      </p>
+
+      <p>
+        We grew up loving those moments. And one day, we thought:  
+        <em>“Why not share these memories with the world?”</em>
+      </p>
+
+      <p data-aos="fade-up">
+        That’s how <strong>Vindhu Vinodham</strong> was born — not just as a restaurant,  
+        but as a place where people can relive the taste of home, feel the love in every dish,  
+        and enjoy the true flavors of Telugu cooking.
+      </p>
+
+      <p data-aos="fade-up">
+        To serve food that makes you smile, remember home, and come back for more.  
+        <br><br>
+        <strong>Come. Sit down. Eat like family.</strong><br>  
+        ✨ <strong>This is Vindhu Vinodham.</strong>
+      </p>
+    </div>
+      </div>
+  </div>
+  
+</section>
+
+<section id="telugu-menu">
+  <div class="menu-container">
+    <h2 class="menu-heading" data-aos="fade-up">🍲 Telugu Ruchulu – Tempting Andhra Vantalu</h2>
+    <p class="menu-subtitle" data-aos="fade-up" data-aos-delay="100">
+      Handpicked native dishes from the heart of Andhra kitchens – spicy, soulful, and unforgettable.
+    </p>
+
+    <div class="menu-grid">
+      <div class="menu-card" data-aos="zoom-in" data-aos-delay="100">
+        <h3>🐔 Natu Kodi Pulusu</h3>
+        <p>Country chicken in a fiery tangy gravy</p>
+      </div>
+      <div class="menu-card" data-aos="zoom-in" data-aos-delay="200">
+        <h3>🍛 Gongura Mamsam</h3>
+        <p>Mutton simmered in sorrel leaf chutney</p>
+      </div>
+      <div class="menu-card" data-aos="zoom-in" data-aos-delay="300">
+        <h3>🥞 Pesarattu</h3>
+        <p>Green gram dosa with spicy ginger chutney</p>
+      </div>
+      <div class="menu-card" data-aos="zoom-in" data-aos-delay="400">
+        <h3>🍚 Pulihora</h3>
+        <p>Tamarind rice, tangy and tempered to perfection</p>
+      </div>
     </div>
   </div>
-  <script src="script.js"></script>
+</section>
+
+  </main>
+<footer id="site-footer">
+  <section id="contact-us">
+    <p>This website is an imagined project by Velpuri Sairam.</p>
+  <p>It is a personal creation and does not represent any real restaurant.</p>
+  <p>All visuals and content are used for conceptual purposes only.</p>
+  <p>
+    Contact: 
+    <a href="mailto:sairamvelpuri398@gmail.com">sairamvelpuri398@gmail.com</a> | 
+    <a href="https://linkedin.com/in/velpuri-sairam-25a402299" target="_blank">LinkedIn</a>
+  </p>
+  </section>
+  
+</footer>
+
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>
+  AOS.init();
+</script>
 </body>
 </html>
